@@ -1,0 +1,301 @@
+{
+  "keys": "D:\\Github\\eggjs-learning\\config\\config.default.js",
+  "view": {
+    "defaultViewEngine": "D:\\Github\\eggjs-learning\\config\\config.default.js",
+    "mapping": {
+      ".tpl": "D:\\Github\\eggjs-learning\\config\\config.default.js"
+    },
+    "root": "D:\\Github\\eggjs-learning\\node_modules\\egg-view\\config\\config.default.js",
+    "cache": "D:\\Github\\eggjs-learning\\node_modules\\egg-view\\config\\config.local.js",
+    "defaultExtension": "D:\\Github\\eggjs-learning\\node_modules\\egg-view\\config\\config.default.js"
+  },
+  "session": {
+    "maxAge": "D:\\Github\\eggjs-learning\\node_modules\\egg-session\\config\\config.default.js",
+    "key": "D:\\Github\\eggjs-learning\\node_modules\\egg-session\\config\\config.default.js",
+    "httpOnly": "D:\\Github\\eggjs-learning\\node_modules\\egg-session\\config\\config.default.js",
+    "encrypt": "D:\\Github\\eggjs-learning\\node_modules\\egg-session\\config\\config.default.js",
+    "logValue": "D:\\Github\\eggjs-learning\\node_modules\\egg-session\\config\\config.default.js"
+  },
+  "security": {
+    "domainWhiteList": "D:\\Github\\eggjs-learning\\node_modules\\egg-security\\config\\config.default.js",
+    "protocolWhiteList": "D:\\Github\\eggjs-learning\\node_modules\\egg-security\\config\\config.default.js",
+    "defaultMiddleware": "D:\\Github\\eggjs-learning\\node_modules\\egg-security\\config\\config.default.js",
+    "csrf": {
+      "enable": "D:\\Github\\eggjs-learning\\node_modules\\egg-security\\config\\config.default.js",
+      "type": "D:\\Github\\eggjs-learning\\node_modules\\egg-security\\config\\config.default.js",
+      "ignoreJSON": "D:\\Github\\eggjs-learning\\node_modules\\egg-security\\config\\config.default.js",
+      "useSession": "D:\\Github\\eggjs-learning\\node_modules\\egg-security\\config\\config.default.js",
+      "cookieName": "D:\\Github\\eggjs-learning\\node_modules\\egg-security\\config\\config.default.js",
+      "sessionName": "D:\\Github\\eggjs-learning\\node_modules\\egg-security\\config\\config.default.js",
+      "headerName": "D:\\Github\\eggjs-learning\\node_modules\\egg-security\\config\\config.default.js",
+      "bodyName": "D:\\Github\\eggjs-learning\\node_modules\\egg-security\\config\\config.default.js",
+      "queryName": "D:\\Github\\eggjs-learning\\node_modules\\egg-security\\config\\config.default.js",
+      "rotateWhenInvalid": "D:\\Github\\eggjs-learning\\node_modules\\egg-security\\config\\config.default.js",
+      "supportedRequests": "D:\\Github\\eggjs-learning\\node_modules\\egg-security\\config\\config.default.js",
+      "refererWhiteList": "D:\\Github\\eggjs-learning\\node_modules\\egg-security\\config\\config.default.js",
+      "cookieOptions": {
+        "signed": "D:\\Github\\eggjs-learning\\node_modules\\egg-security\\config\\config.default.js"
+      }
+    },
+    "xframe": {
+      "enable": "D:\\Github\\eggjs-learning\\node_modules\\egg-security\\config\\config.default.js",
+      "value": "D:\\Github\\eggjs-learning\\node_modules\\egg-security\\config\\config.default.js"
+    },
+    "hsts": {
+      "enable": "D:\\Github\\eggjs-learning\\node_modules\\egg-security\\config\\config.local.js",
+      "maxAge": "D:\\Github\\eggjs-learning\\node_modules\\egg-security\\config\\config.default.js",
+      "includeSubdomains": "D:\\Github\\eggjs-learning\\node_modules\\egg-security\\config\\config.default.js"
+    },
+    "dta": {
+      "enable": "D:\\Github\\eggjs-learning\\node_modules\\egg-security\\config\\config.default.js"
+    },
+    "methodnoallow": {
+      "enable": "D:\\Github\\eggjs-learning\\node_modules\\egg-security\\config\\config.default.js"
+    },
+    "noopen": {
+      "enable": "D:\\Github\\eggjs-learning\\node_modules\\egg-security\\config\\config.default.js"
+    },
+    "nosniff": {
+      "enable": "D:\\Github\\eggjs-learning\\node_modules\\egg-security\\config\\config.default.js"
+    },
+    "referrerPolicy": {
+      "enable": "D:\\Github\\eggjs-learning\\node_modules\\egg-security\\config\\config.default.js",
+      "value": "D:\\Github\\eggjs-learning\\node_modules\\egg-security\\config\\config.default.js"
+    },
+    "xssProtection": {
+      "enable": "D:\\Github\\eggjs-learning\\node_modules\\egg-security\\config\\config.default.js",
+      "value": "D:\\Github\\eggjs-learning\\node_modules\\egg-security\\config\\config.default.js"
+    },
+    "csp": {
+      "enable": "D:\\Github\\eggjs-learning\\node_modules\\egg-security\\config\\config.default.js",
+      "policy": "D:\\Github\\eggjs-learning\\node_modules\\egg-security\\config\\config.default.js"
+    },
+    "ssrf": {
+      "ipBlackList": "D:\\Github\\eggjs-learning\\node_modules\\egg-security\\config\\config.default.js",
+      "ipExceptionList": "D:\\Github\\eggjs-learning\\node_modules\\egg-security\\config\\config.default.js",
+      "hostnameExceptionList": "D:\\Github\\eggjs-learning\\node_modules\\egg-security\\config\\config.default.js",
+      "checkAddress": "D:\\Github\\eggjs-learning\\node_modules\\egg-security\\config\\config.default.js"
+    }
+  },
+  "helper": {
+    "shtml": "D:\\Github\\eggjs-learning\\node_modules\\egg-security\\config\\config.default.js"
+  },
+  "jsonp": {
+    "limit": "D:\\Github\\eggjs-learning\\node_modules\\egg-jsonp\\config\\config.default.js",
+    "callback": "D:\\Github\\eggjs-learning\\node_modules\\egg-jsonp\\config\\config.default.js",
+    "csrf": "D:\\Github\\eggjs-learning\\node_modules\\egg-jsonp\\config\\config.default.js"
+  },
+  "onerror": {
+    "errorPageUrl": "D:\\Github\\eggjs-learning\\node_modules\\egg-onerror\\config\\config.default.js",
+    "appErrorFilter": "D:\\Github\\eggjs-learning\\node_modules\\egg-onerror\\config\\config.default.js",
+    "templatePath": "D:\\Github\\eggjs-learning\\node_modules\\egg-onerror\\config\\config.default.js"
+  },
+  "i18n": {
+    "defaultLocale": "D:\\Github\\eggjs-learning\\node_modules\\egg-i18n\\config\\config.default.js",
+    "dirs": "D:\\Github\\eggjs-learning\\node_modules\\egg-i18n\\config\\config.default.js",
+    "queryField": "D:\\Github\\eggjs-learning\\node_modules\\egg-i18n\\config\\config.default.js",
+    "cookieField": "D:\\Github\\eggjs-learning\\node_modules\\egg-i18n\\config\\config.default.js",
+    "cookieDomain": "D:\\Github\\eggjs-learning\\node_modules\\egg-i18n\\config\\config.default.js",
+    "cookieMaxAge": "D:\\Github\\eggjs-learning\\node_modules\\egg-i18n\\config\\config.default.js"
+  },
+  "watcher": {
+    "type": "D:\\Github\\eggjs-learning\\node_modules\\egg-watcher\\config\\config.local.js",
+    "eventSources": {
+      "default": "D:\\Github\\eggjs-learning\\node_modules\\egg-watcher\\config\\config.default.js",
+      "development": "D:\\Github\\eggjs-learning\\node_modules\\egg-watcher\\config\\config.default.js"
+    }
+  },
+  "customLogger": {
+    "scheduleLogger": {
+      "consoleLevel": "D:\\Github\\eggjs-learning\\node_modules\\egg-schedule\\config\\config.default.js",
+      "file": "D:\\Github\\eggjs-learning\\node_modules\\egg-schedule\\config\\config.default.js"
+    }
+  },
+  "schedule": {
+    "directory": "D:\\Github\\eggjs-learning\\node_modules\\egg-schedule\\config\\config.default.js"
+  },
+  "multipart": {
+    "mode": "D:\\Github\\eggjs-learning\\node_modules\\egg-multipart\\config\\config.default.js",
+    "autoFields": "D:\\Github\\eggjs-learning\\node_modules\\egg-multipart\\config\\config.default.js",
+    "defaultCharset": "D:\\Github\\eggjs-learning\\node_modules\\egg-multipart\\config\\config.default.js",
+    "defaultParamCharset": "D:\\Github\\eggjs-learning\\node_modules\\egg-multipart\\config\\config.default.js",
+    "fieldNameSize": "D:\\Github\\eggjs-learning\\node_modules\\egg-multipart\\config\\config.default.js",
+    "fieldSize": "D:\\Github\\eggjs-learning\\node_modules\\egg-multipart\\config\\config.default.js",
+    "fields": "D:\\Github\\eggjs-learning\\node_modules\\egg-multipart\\config\\config.default.js",
+    "fileSize": "D:\\Github\\eggjs-learning\\node_modules\\egg-multipart\\config\\config.default.js",
+    "files": "D:\\Github\\eggjs-learning\\node_modules\\egg-multipart\\config\\config.default.js",
+    "fileExtensions": "D:\\Github\\eggjs-learning\\node_modules\\egg-multipart\\config\\config.default.js",
+    "whitelist": "D:\\Github\\eggjs-learning\\node_modules\\egg-multipart\\config\\config.default.js",
+    "allowArrayField": "D:\\Github\\eggjs-learning\\node_modules\\egg-multipart\\config\\config.default.js",
+    "tmpdir": "D:\\Github\\eggjs-learning\\node_modules\\egg-multipart\\config\\config.default.js",
+    "cleanSchedule": {
+      "cron": "D:\\Github\\eggjs-learning\\node_modules\\egg-multipart\\config\\config.default.js",
+      "disable": "D:\\Github\\eggjs-learning\\node_modules\\egg-multipart\\config\\config.default.js"
+    }
+  },
+  "development": {
+    "watchDirs": "D:\\Github\\eggjs-learning\\node_modules\\egg-development\\config\\config.default.js",
+    "ignoreDirs": "D:\\Github\\eggjs-learning\\node_modules\\egg-development\\config\\config.default.js",
+    "fastReady": "D:\\Github\\eggjs-learning\\node_modules\\egg-development\\config\\config.default.js",
+    "reloadOnDebug": "D:\\Github\\eggjs-learning\\node_modules\\egg-development\\config\\config.default.js",
+    "overrideDefault": "D:\\Github\\eggjs-learning\\node_modules\\egg-development\\config\\config.default.js",
+    "overrideIgnore": "D:\\Github\\eggjs-learning\\node_modules\\egg-development\\config\\config.default.js"
+  },
+  "logrotator": {
+    "filesRotateByHour": "D:\\Github\\eggjs-learning\\node_modules\\egg-logrotator\\config\\config.default.js",
+    "hourDelimiter": "D:\\Github\\eggjs-learning\\node_modules\\egg-logrotator\\config\\config.default.js",
+    "filesRotateBySize": "D:\\Github\\eggjs-learning\\node_modules\\egg-logrotator\\config\\config.default.js",
+    "maxFileSize": "D:\\Github\\eggjs-learning\\node_modules\\egg-logrotator\\config\\config.default.js",
+    "maxFiles": "D:\\Github\\eggjs-learning\\node_modules\\egg-logrotator\\config\\config.default.js",
+    "rotateDuration": "D:\\Github\\eggjs-learning\\node_modules\\egg-logrotator\\config\\config.default.js",
+    "maxDays": "D:\\Github\\eggjs-learning\\node_modules\\egg-logrotator\\config\\config.default.js"
+  },
+  "static": {
+    "prefix": "D:\\Github\\eggjs-learning\\node_modules\\egg-static\\config\\config.default.js",
+    "dir": "D:\\Github\\eggjs-learning\\node_modules\\egg-static\\config\\config.default.js",
+    "dynamic": "D:\\Github\\eggjs-learning\\node_modules\\egg-static\\config\\config.default.js",
+    "preload": "D:\\Github\\eggjs-learning\\node_modules\\egg-static\\config\\config.default.js",
+    "buffer": "D:\\Github\\eggjs-learning\\node_modules\\egg-static\\config\\config.default.js",
+    "maxFiles": "D:\\Github\\eggjs-learning\\node_modules\\egg-static\\config\\config.default.js"
+  },
+  "nunjucks": {
+    "autoescape": "D:\\Github\\eggjs-learning\\node_modules\\egg-view-nunjucks\\config\\config.default.js",
+    "throwOnUndefined": "D:\\Github\\eggjs-learning\\node_modules\\egg-view-nunjucks\\config\\config.default.js",
+    "trimBlocks": "D:\\Github\\eggjs-learning\\node_modules\\egg-view-nunjucks\\config\\config.default.js",
+    "lstripBlocks": "D:\\Github\\eggjs-learning\\node_modules\\egg-view-nunjucks\\config\\config.default.js",
+    "cache": "D:\\Github\\eggjs-learning\\node_modules\\egg-view-nunjucks\\config\\config.local.js"
+  },
+  "env": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+  "name": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+  "cookies": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+  "proxy": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+  "maxIpsCount": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+  "maxProxyCount": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+  "protocolHeaders": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+  "ipHeaders": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+  "hostHeaders": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+  "pkg": {
+    "name": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+    "version": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+    "description": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+    "main": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+    "scripts": {
+      "dev": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js"
+    },
+    "repository": {
+      "type": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+      "url": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js"
+    },
+    "keywords": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+    "author": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+    "license": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+    "bugs": {
+      "url": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js"
+    },
+    "homepage": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+    "dependencies": {
+      "egg": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+      "egg-view-nunjucks": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js"
+    },
+    "devDependencies": {
+      "egg-bin": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js"
+    }
+  },
+  "baseDir": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+  "HOME": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+  "rundir": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+  "dump": {
+    "ignore": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+    "timing": {
+      "slowBootActionMinDuration": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js"
+    }
+  },
+  "confusedConfigurations": {
+    "bodyparser": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+    "notFound": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+    "sitefile": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+    "middlewares": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+    "httpClient": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js"
+  },
+  "notfound": {
+    "pageUrl": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js"
+  },
+  "siteFile": {
+    "/favicon.ico": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+    "cacheControl": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js"
+  },
+  "bodyParser": {
+    "enable": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+    "encoding": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+    "formLimit": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+    "jsonLimit": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+    "textLimit": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+    "strict": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+    "queryString": {
+      "arrayLimit": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+      "depth": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+      "parameterLimit": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js"
+    },
+    "onerror": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js"
+  },
+  "logger": {
+    "dir": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+    "encoding": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+    "env": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+    "level": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+    "consoleLevel": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+    "disableConsoleAfterReady": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+    "outputJSON": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+    "buffer": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+    "appLogName": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+    "coreLogName": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+    "agentLogName": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+    "errorLogName": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+    "coreLogger": {
+      "consoleLevel": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.local.js"
+    },
+    "allowDebugAtProd": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+    "enablePerformanceTimer": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+    "enableFastContextLogger": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js"
+  },
+  "httpclient": {
+    "enableDNSCache": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+    "dnsCacheLookupInterval": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+    "dnsCacheMaxLength": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+    "request": {
+      "timeout": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js"
+    },
+    "httpAgent": {
+      "keepAlive": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+      "freeSocketTimeout": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+      "maxSockets": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+      "maxFreeSockets": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js"
+    },
+    "httpsAgent": {
+      "keepAlive": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+      "freeSocketTimeout": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+      "maxSockets": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+      "maxFreeSockets": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js"
+    },
+    "useHttpClientNext": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js"
+  },
+  "meta": {
+    "enable": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+    "logging": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js"
+  },
+  "coreMiddleware": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+  "workerStartTimeout": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+  "serverTimeout": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+  "cluster": {
+    "listen": {
+      "path": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+      "port": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+      "hostname": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js"
+    }
+  },
+  "clusterClient": {
+    "maxWaitTime": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js",
+    "responseTimeout": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js"
+  },
+  "onClientError": "D:\\Github\\eggjs-learning\\node_modules\\egg\\config\\config.default.js"
+}

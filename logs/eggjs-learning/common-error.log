@@ -1,0 +1,8 @@
+2025-10-06 14:03:43,961 ERROR 200056 nodejs.ClusterClientNoResponseError: client no response in 2650553ms exceeding maxIdleTime 60000ms, maybe the connection is close on other side.
+    at Timeout._onTimeout (D:\Github\eggjs-learning\node_modules\cluster-client\lib\leader.js:79:25)
+    at listOnTimeout (node:internal/timers:588:17)
+    at process.processTimers (node:internal/timers:523:7)
+name: "ClusterClientNoResponseError"
+pid: 200056
+hostname: Wingsoffreedom-PC
+

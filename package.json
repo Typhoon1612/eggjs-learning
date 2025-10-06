@@ -1,0 +1,29 @@
+{
+  "name": "eggjs-learning",
+  "version": "1.0.0",
+  "description": "just learning egg.js",
+  "main": "index.js",
+  "scripts": {
+    "dev": "egg-bin dev"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Typhoon1612/eggjs-learning.git"
+  },
+  "keywords": [
+    "\"eggjs\""
+  ],
+  "author": "WK",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Typhoon1612/eggjs-learning/issues"
+  },
+  "homepage": "https://github.com/Typhoon1612/eggjs-learning#readme",
+  "dependencies": {
+    "egg": "^3.31.0",
+    "egg-view-nunjucks": "^2.3.0"
+  },
+  "devDependencies": {
+    "egg-bin": "^6.13.0"
+  }
+}
